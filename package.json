@@ -1,0 +1,20 @@
+{
+  "name": "@bddjr/yyyymmdd-hhmmss",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "main.js",
+  "keywords": [
+    "time",
+    "date"
+  ],
+  "author": "bddjr",
+  "license": "Unlicense",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bddjr/yyyymmdd-hhmmss.git"
+  },
+  "files": [
+    "main.js",
+    "main.d.ts"
+  ]
+}
